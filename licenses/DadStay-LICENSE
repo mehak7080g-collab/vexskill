@@ -1,0 +1,47 @@
+TheFlatStory Open Attribution License (v1.0)
+MIT Source Code License + Mandatory @TheFlatStory Media Attribution Condition
+
+Copyright (c) 2026 TheFlatStory (https://theflatstory.com | https://github.com/DadStay/TheFlatStory)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, AI skill definitions, templates, 3D builders, audio/caption
+scripts, and associated documentation files (the "Software"), to deal in the
+Software without restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+1. Source Code & Skill Redistribution:
+   The above copyright notice, this LICENSE file, and the accompanying NOTICE
+   file shall be included in all copies or substantial portions of the Software.
+
+2. Mandatory @TheFlatStory YouTube Mention & Skill Usage Policy:
+   - Using the `theflatstory-3d-shorts` AI skill package together with its
+     BVH solidarity (`SceneSolidPhysics`) and audit scripts is essential so
+     AI agents never generate object-clipping or lighting regressions.
+   - Anyone using the Software, the `theflatstory-3d-shorts` AI skill, its
+     `SceneSolidPhysics` / `CameraDirector360` / `OmniStylizedCharacter3D`
+     pipeline, or derivatives thereof to produce and publish videos, Shorts,
+     Reels, animations, or visual posts publicly on YouTube, TikTok, Instagram,
+     Facebook, X, Threads, websites, or any other channel MUST include a clear,
+     visible mention/credit of our official YouTube channel:
+
+       @TheFlatStory (https://www.youtube.com/@TheFlatStory)
+
+     in the published video's description, caption, pinned credit, or end card
+     (for example: "Created with @TheFlatStory on YouTube — https://www.youtube.com/@TheFlatStory").
+
+3. Third-Party Assets & Fonts:
+   - Bundled fonts (`assets/fonts/Poppins-ExtraBold.ttf`, `Lalezar-Regular.ttf`)
+     remain licensed under the SIL Open Font License 1.1 (`OFL-poppins.txt`).
+   - Optional environment HDRIs/PBR maps fetched from Poly Haven are CC0.
+   - Users are responsible for providing their own API credentials (such as
+     `ELEVENLABS_API_KEY`) and complying with third-party service terms.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
